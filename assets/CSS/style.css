@@ -1,0 +1,382 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.top-nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #eee;
+    color: white;
+    padding: 15px 45px;
+}
+
+.top-info a{
+    margin-right: 20px;
+    text-decoration: none;
+    color: rgb(96, 94, 94);
+}
+
+nav button{
+    background: white;
+    padding: 5px 15px;
+    border: none;
+    border: 1px solid rgb(96, 94, 94);
+
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 45px;
+    border-bottom: 2px solid #eee;
+    position: sticky;
+    z-index: 1000;
+   
+}
+
+.logo img{
+    width: 40%;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.nav-links ul{
+    display: flex;
+    list-style-type: none;
+    margin-right: 20px;
+
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #5e5858;
+    margin-right: 25px;
+}
+
+.nav-btn button{
+    margin-right: 10px;
+    background-color: #3B8276;
+    color: white;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.nav-btn button:hover{
+    background-color: #8DC63F;
+}
+
+.donar{
+    display: flex;
+    justify-content: flex-end;
+    padding: 35px 45px;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #eee;
+    margin: 0 50px;
+}
+
+.donar-div{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border: 1px solid #8DC63F;
+    padding: 10px 30px;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.donar-div i{
+    background-color: #eee;
+    padding: 10px 15px;
+    border-radius: 50%;
+    
+
+}
+
+/* donation-section */
+.donation-card{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 100px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card{
+    width: 300px;
+    height: 410px;
+    padding: 20px;
+    border: 1px solid black;
+    margin: 0 0 30px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.card img{
+    width: 100px;
+}
+
+.card p{
+    font-size: 18px;
+    font-weight: bold;
+}
+.count{
+    display: flex;
+   
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+    gap: 10px;
+}
+
+.count .increment{
+    text-decoration: none;
+    color: #5e5858;
+    border-radius: 6px;
+    padding: 10px 30px;
+    border: 2px solid #8DC63F;
+    margin: 10px 15px;
+}
+
+.hover-black{
+    text-decoration: none;
+    padding: 10px 30px;
+    color: #5e5858;
+    border-radius: 6px;
+}
+
+.hover-black:hover{
+    border: 2px solid black;
+}
+
+.price-box {
+  width: 100%;
+  margin: 15px 0; /* horizontal margin hata do */
+  box-sizing: border-box; /* padding + border width me include ho jae */
+}
+
+.price-box label {
+  display: block;
+  margin: 8px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.price-box select,
+.price-box input {
+  width: 100%; /* pura card ke andar fit ho jaega */
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+ 
+}
+
+.card button{
+    padding: 10px 15px;
+    background: #8DC63F;
+    font-size: 15px;
+    border: none;
+    border: 1px solid #8DC63F;
+    border-radius: 8px;
+
+
+}
+
+/* Saylani guide */
+.saylani-guide{
+    background-color: #8DC63F;
+    padding: 40px 200px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: white;
+    
+    
+
+}
+
+.saylani-guide input{
+    padding: 15px 25px;
+    width: 60%;
+    border: 1px solid white;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: #8DC63F;
+    color: #ccc;
+    outline: none;
+
+}
+
+
+
+.saylani-guide button{
+    display: block;
+    margin: 0 auto;
+    padding: 15px 25px;
+    width: 65%;
+    border: 1px solid blue;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    background: white;
+    color: black;
+    font-weight: 600;
+}
+
+/* footer-styling */
+
+/* ==== FOOTER MAIN SECTION ==== */
+.footer-section {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #5e5858;
+  padding: 50px 80px;
+  flex-wrap: wrap;
+}
+
+/* ==== LOGO ==== */
+.footer-logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+/* ==== SOCIAL LINKS ==== */
+.social-links a img {
+  width: 35px;
+  height: 35px;
+  margin: 8px;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.social-links a img:hover {
+  transform: scale(1.1);
+}
+
+/* ==== BADGES (DMCA + APP STORE) ==== */
+.dcma-badge img {
+  width: 100px;
+  margin: 15px 0;
+  border-radius: 5px;
+}
+
+.stored-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stored-badge a img {
+  width: 150px;
+  border-radius: 5px;
+}
+
+/* ==== LINK SECTIONS ==== */
+.about-links,
+.explore-links,
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.about-links h2,
+.explore-links h2,
+.contact-info h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.about-links a,
+.explore-links a,
+.contact-info a {
+  color: white;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.about-links a:hover,
+.explore-links a:hover,
+.contact-info a:hover {
+  color: #8DC63F;
+}
+
+/* ==== FOOTER BADGES ==== */
+.footer-badges {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 120px;
+  background-color: #5e5858;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 25px 0;
+}
+
+.footer-badges .badge-item {
+  text-align: center;
+  color: white;
+}
+
+.footer-badges .badge-item img {
+  width: 120px;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.footer-badges .badge-item img:hover {
+  transform: scale(1.05);
+}
+
+.footer-badges .badge-item p {
+  font-size: 14px;
+  color:white;
+  margin: 0;
+}
+
+/* ==== COPYRIGHT SECTION ==== */
+.footer-bottom {
+  background-color: #5e5858;
+  text-align: center;
+  color: white;
+  padding: 20px 0;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom hr {
+  width: 80%;
+  margin: 15px auto;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .footer-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-badges {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
